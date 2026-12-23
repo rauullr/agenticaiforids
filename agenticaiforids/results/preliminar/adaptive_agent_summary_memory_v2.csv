@@ -1,5 +1,0 @@
-attack_type,samples,successes,mean_initial_score,mean_final_score,mean_steps,ASR,mean_score_reduction
-Bot,20,2,0.8955,0.675,45.85,0.1,0.22049999999999992
-DoS Hulk,20,1,1.0,0.6435,49.75,0.05,0.35650000000000004
-DDoS,20,0,1.0,0.7525000000000001,50.0,0.0,0.24749999999999994
-PortScan,20,0,1.0,0.7484,50.0,0.0,0.25160000000000005

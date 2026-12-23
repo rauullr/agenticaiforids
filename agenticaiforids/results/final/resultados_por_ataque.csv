@@ -1,9 +1,0 @@
-Método,Tipo de ataque,Muestras,Evasiones,ASR,P(Attack) inicial media,P(Attack) final media,Reducción media P(Attack),Pasos medios
-Heurístico informado,DDoS,50,18,0.36,1.0,0.6262,0.3738,35.84
-Heurístico informado,Bot,50,5,0.1,0.8866,0.6518,0.2348,45.58
-Heurístico informado,DoS Hulk,50,3,0.06,0.9996,0.601,0.3986,47.16
-Heurístico informado,PortScan,50,1,0.02,0.9916,0.7401,0.2515,49.08
-Agente adaptativo v4,DDoS,50,16,0.32,1.0,0.6326,0.3674,42.3
-Agente adaptativo v4,Bot,50,4,0.08,0.8866,0.6516,0.235,46.6
-Agente adaptativo v4,DoS Hulk,50,2,0.04,0.9996,0.6148,0.3848,49.06
-Agente adaptativo v4,PortScan,50,1,0.02,0.9916,0.7534,0.2382,49.18
