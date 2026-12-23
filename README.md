@@ -18,7 +18,7 @@ Se comparan dos métodos sobre las mismas 200 muestras:
 - **Agente adaptativo:** elige entre 30 acciones con una política *epsilon-greedy* y recuerda cuáles funcionaron con cada familia de ataque.
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Flujo malicioso<br>detectado] --> B[Elegir acción]
     B --> C[Modificar una<br>característica]
     C --> D[Consultar al IDS]
