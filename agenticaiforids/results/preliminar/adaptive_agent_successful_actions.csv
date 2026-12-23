@@ -1,0 +1,14 @@
+step,feature,action,score,reward,accepted,attack_type,sample_index
+2,Total Length of Bwd Packets,1.2,0.68,0.31999999999999995,True,DDoS,110174
+6,Total Length of Bwd Packets,1.2,0.66,0.020000000000000018,True,DDoS,110174
+18,Total Backward Packets,3.0,0.6,0.06000000000000005,True,DDoS,110174
+36,Total Backward Packets,2.0,0.49,0.10999999999999999,True,DDoS,110174
+0,Total Length of Bwd Packets,1.2,0.69,0.31000000000000005,True,DDoS,75256
+1,Total Backward Packets,3.0,0.56,0.1299999999999999,True,DDoS,75256
+2,Total Backward Packets,3.0,0.5,0.06000000000000005,True,DDoS,75256
+12,Total Length of Bwd Packets,1.2,0.48,0.020000000000000018,True,DDoS,75256
+0,Total Backward Packets,-1.0,0.56,0.019999999999999907,True,Bot,684419
+1,Total Backward Packets,-1.0,0.55,0.010000000000000009,True,Bot,684419
+2,Total Fwd Packets,-2.0,0.48,0.07000000000000006,True,Bot,684419
+1,Total Fwd Packets,2.0,0.52,0.010000000000000009,True,Bot,702011
+4,Flow Duration,1.2,0.48,0.040000000000000036,True,Bot,702011

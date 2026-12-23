@@ -1,0 +1,9 @@
+method,attack_type,samples,successes,mean_initial_score,mean_final_score,mean_steps,ASR,mean_score_reduction
+Adaptive_Agent_v2,Bot,20,2,0.8955,0.6765,45.4,0.1,0.21899999999999997
+Adaptive_Agent_v2,DDoS,20,2,1.0,0.687,47.5,0.1,0.31299999999999994
+Adaptive_Agent_v2,DoS Hulk,20,0,1.0,0.7020000000000001,50.0,0.0,0.29799999999999993
+Adaptive_Agent_v2,PortScan,20,0,1.0,0.7554000000000001,50.0,0.0,0.24459999999999993
+Heuristic_Informed,DDoS,20,6,1.0,0.6205,37.9,0.3,0.37949999999999995
+Heuristic_Informed,DoS Hulk,20,2,1.0,0.597,45.3,0.1,0.403
+Heuristic_Informed,Bot,20,1,0.8955,0.6479999999999999,47.8,0.05,0.24750000000000005
+Heuristic_Informed,PortScan,20,0,1.0,0.7524,50.0,0.0,0.24760000000000004
