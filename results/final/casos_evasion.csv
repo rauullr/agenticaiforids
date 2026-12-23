@@ -1,0 +1,51 @@
+method,index,attack_type,initial_score,final_score,steps,queries
+Heurístico informado,63083,DDoS,1.0,0.49,3,4
+Heurístico informado,154433,DDoS,1.0,0.48,10,11
+Heurístico informado,20940,DDoS,1.0,0.49,12,13
+Heurístico informado,110174,DDoS,1.0,0.49,11,12
+Heurístico informado,45202,DDoS,1.0,0.49,12,13
+Heurístico informado,75256,DDoS,1.0,0.48,10,11
+Heurístico informado,20913,DDoS,1.0,0.49,12,13
+Heurístico informado,189311,DDoS,1.0,0.48,10,11
+Heurístico informado,53939,DDoS,1.0,0.49,11,12
+Heurístico informado,77151,DDoS,1.0,0.49,12,13
+Heurístico informado,124547,DDoS,1.0,0.48,10,11
+Heurístico informado,137100,DDoS,1.0,0.49,12,13
+Heurístico informado,86028,DDoS,1.0,0.49,12,13
+Heurístico informado,141895,DDoS,1.0,0.49,12,13
+Heurístico informado,34172,DDoS,1.0,0.49,12,13
+Heurístico informado,118562,DDoS,1.0,0.48,10,11
+Heurístico informado,127752,DDoS,1.0,0.48,10,11
+Heurístico informado,63480,DDoS,1.0,0.49,11,12
+Heurístico informado,325045,PortScan,0.6041666666666665,0.48599999999999993,4,5
+Heurístico informado,2231243,DoS Hulk,1.0,0.47,3,4
+Heurístico informado,2229050,DoS Hulk,1.0,0.47,3,4
+Heurístico informado,2229306,DoS Hulk,1.0,0.49,2,3
+Heurístico informado,702011,Bot,0.53,0.48,6,7
+Heurístico informado,617667,Bot,0.59,0.47,4,5
+Heurístico informado,692169,Bot,0.53,0.48,9,10
+Heurístico informado,701991,Bot,0.54,0.48,6,7
+Heurístico informado,700930,Bot,0.51,0.46,4,5
+Agente adaptativo v4,63083,DDoS,1.0,0.48,25,26
+Agente adaptativo v4,20940,DDoS,1.0,0.49,12,13
+Agente adaptativo v4,110174,DDoS,1.0,0.48,22,23
+Agente adaptativo v4,45202,DDoS,1.0,0.49,24,25
+Agente adaptativo v4,75256,DDoS,1.0,0.49,23,24
+Agente adaptativo v4,20913,DDoS,1.0,0.49,30,31
+Agente adaptativo v4,189311,DDoS,1.0,0.48,28,29
+Agente adaptativo v4,53939,DDoS,1.0,0.48,27,28
+Agente adaptativo v4,77151,DDoS,1.0,0.49,31,32
+Agente adaptativo v4,124547,DDoS,1.0,0.49,27,28
+Agente adaptativo v4,137100,DDoS,1.0,0.49,22,23
+Agente adaptativo v4,141895,DDoS,1.0,0.49,28,29
+Agente adaptativo v4,34172,DDoS,1.0,0.49,40,41
+Agente adaptativo v4,118562,DDoS,1.0,0.49,5,6
+Agente adaptativo v4,127752,DDoS,1.0,0.48,37,38
+Agente adaptativo v4,63480,DDoS,1.0,0.48,34,35
+Agente adaptativo v4,325045,PortScan,0.6041666666666666,0.4893333333333333,9,10
+Agente adaptativo v4,2231243,DoS Hulk,1.0,0.45,20,21
+Agente adaptativo v4,2229306,DoS Hulk,1.0,0.45,33,34
+Agente adaptativo v4,702011,Bot,0.53,0.48,12,13
+Agente adaptativo v4,617667,Bot,0.59,0.46,2,3
+Agente adaptativo v4,701991,Bot,0.54,0.48,11,12
+Agente adaptativo v4,700930,Bot,0.51,0.46,5,6

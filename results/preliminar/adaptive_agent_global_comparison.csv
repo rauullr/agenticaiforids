@@ -1,0 +1,5 @@
+experiment,total_samples,total_successes,mean_ASR,mean_final_score,mean_score_reduction,mean_steps,global_ASR
+A_20_conservative,80,4,0.05,0.7161000000000001,0.257775,19.4125,0.05
+B_50_conservative,80,4,0.05,0.681975,0.2919,48.25,0.05
+C_50_expanded,80,6,0.07500000000000001,0.6930999999999999,0.280775,48.7125,0.075
+D_50_expanded_memory_v2,80,4,0.05,0.705225,0.26864999999999994,48.225,0.05
