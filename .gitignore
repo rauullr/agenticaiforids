@@ -1,0 +1,20 @@
+# Entorno y cachés
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datos y modelo: se regeneran con los notebooks 01-04
+data/
+models/
+*.pkl
+*.joblib
+
+# Salidas de repetir la campaña
+results/reproduccion/
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
